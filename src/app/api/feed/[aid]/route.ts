@@ -7,7 +7,7 @@ export async function GET(request: Request, { params }: { params: { aid: string 
   return NextResponse.json([
     {
       id: aid,
-      audio_url: "https://media-upload.net/uploads/5S9FeDnNyrOE.mp3",
+      audio_url: "/audio/synthwave_sunset.wav",
       title: "Sample Suno Song",
       artist: "Suno AI",
       metadata: {
